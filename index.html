@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vishal Kumar Rajbhar — Handmade Pencil Sketch Artist. Transforming Pencil Into Emotion. Portraits, Realistic Art, Custom Commissions." />
+  <meta name="keywords" content="pencil sketch artist, portrait artist, handmade art, custom commission, realistic drawing, Vishal Kumar Rajbhar" />
+  <meta name="author" content="Vishal Kumar Rajbhar" />
+  <meta property="og:title" content="Vishal Kumar Rajbhar — Pencil Sketch Artist" />
+  <meta property="og:description" content="Transforming Pencil Into Emotion. Handmade portraits, realistic sketches & custom commissions." />
+  <meta property="og:type" content="website" />
+  <title>Vishal Kumar Rajbhar - Pencil Sketch Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ CURSOR ============ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ============ NAV ============ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo" aria-label="Vishal Kumar Rajbhar Home">VKR</a>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light theme" aria-pressed="false">
+        <!-- Moon Icon -->
+        <svg class="theme-icon moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <!-- Sun Icon -->
+        <svg class="theme-icon sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <ul class="nav-links" id="navLinks" role="list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#youtube">Videos</a></li>
+      <li><a href="#commissions">Commissions</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero" aria-label="Hero section">
+    <div class="hero-container container">
+      <div class="hero-text-col fade-up">
+        <span class="hero-eyebrow">Handmade Pencil Sketch Artist</span>
+        <h1 class="hero-name">Vishal Kumar<br /><em>Rajbhar</em></h1>
+        <p class="hero-tagline">Transforming Pencil Into Emotion</p>
+        <div class="hero-actions">
+          <a href="#gallery" class="btn btn-primary">View Gallery</a>
+          <a href="#commissions" class="btn btn-ghost">Commission Artwork</a>
+        </div>
+      </div>
+      <div class="hero-image-col">
+        <div class="hero-showcase-frame fade-up" style="animation-delay: 0.3s;">
+          <img
+            src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=800&auto=format&fit=crop&q=80"
+            alt="Showcase pencil sketch artwork by Vishal Kumar Rajbhar"
+            class="hero-showcase-img"
+          />
+          <div class="hero-showcase-caption">Featured Work: "Silent Elegance"</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about section" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap reveal">
+          <div class="about-img-frame">
+            <img
+              src="https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?w=600&auto=format&fit=crop&q=80"
+              alt="Vishal Kumar Rajbhar working on a pencil sketch"
+              loading="lazy"
+              class="about-img"
+            />
+          </div>
+          <div class="about-img-accent" aria-hidden="true">ART</div>
+        </div>
+        <div class="about-content reveal-right">
+          <span class="section-eyebrow">About the Artist</span>
+          <h2 id="about-heading" class="section-title">Every Line Tells<br /><em>a Story</em></h2>
+          <p class="about-text">
+            I am Vishal Kumar Rajbhar — a self-driven pencil sketch artist whose hands have learned to translate raw
+            emotion onto paper. What began as a childhood fascination with portraits has grown into a lifelong
+            devotion to the craft of handmade art.
+          </p>
+          <p class="about-text">
+            Each sketch I create carries hours of patience, precise shading, and a deep respect for the subject.
+            From hyper-realistic portraits to expressive character studies, I believe every face holds a universe
+            of stories waiting to emerge through graphite and paper.
+          </p>
+          <p class="about-text">
+            Academically, I hold a Diploma in Civil Engineering alongside my foundational education — yet art
+            has always been my truest calling. I channel my technical precision into every stroke, bringing an
+            engineer's eye to an artist's heart.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">500+</span>
+              <span class="stat-label">Artworks</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">200+</span>
+              <span class="stat-label">Commissions</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Years</span>
+            </div>
+          </div>
+          <div class="about-edu">
+            <span class="edu-label">Education</span>
+            <span class="edu-val">10th · 12th · Diploma in Civil Engineering</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery-section section" id="gallery" aria-labelledby="gallery-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Featured Works</span>
+        <h2 id="gallery-heading" class="section-title">The <em>Gallery</em></h2>
+        <p class="section-sub">Hover (or tap on mobile) each piece to discover its story</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="gallery-filters reveal" role="tablist" aria-label="Filter artwork by category">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Works</button>
+        <button class="filter-btn" data-filter="portrait" role="tab" aria-selected="false">Portraits</button>
+        <button class="filter-btn" data-filter="realistic" role="tab" aria-selected="false">Realistic</button>
+        <button class="filter-btn" data-filter="character" role="tab" aria-selected="false">Characters</button>
+      </div>
+
+      <!-- Rectangular Gallery Grid — 12 realistic pencil/charcoal drawings -->
+      <div class="masonry-gallery" id="masonryGallery" role="list">
+
+        <!-- Card 1 -->
+        <article class="art-card reveal-card" data-category="portrait" role="listitem">
+          <div class="art-card-inner">
+            <img
+              src="https://res.cloudinary.com/hmx6diy4/image/upload/v1784653464/page-1_8_emmyua.png"
+              alt="Silent Grace pencil sketch portrait"
+              loading="lazy"
+              class="art-img"
+            />
+            <div class="art-overlay">
+              <div class="art-overlay-content">
+                <span class="art-cat">Portrait</span>
+                <h3 class="art-title">Silent Grace</h3>
+                <p class="art-desc">A study in delicate contours and soft graphite transitions.</p>
+                <div class="art-meta">
+                  <span>Graphite · 2H–8B</span>
+                  <span>2024 · 18hrs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="art-card reveal-card" data-category="realistic" role="listitem">
+          <div class="art-card-inner">
+            <img
+              src="https://res.cloudinary.com/hmx6diy4/image/upload/v1784653457/page-1_15_o214po.png"
+              alt="Window to the Soul eye pencil drawing"
+              loading="lazy"
+              class="art-img"
+            />
+            <div class="art-overlay">
+              <div class="art-overlay-content">
+                <span class="art-cat">Realistic</span>
+                <h3 class="art-title">Window to the Soul</h3>
+                <p class="art-desc">Anatomical study of eyes, reflecting light and emotion.</p>
+                <div class="art-meta">
+                  <span>Graphite · 4H–9B</span>
+                  <span>2024 · 12hrs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="art-card reveal-card" data-category="portrait" role="listitem">
+          <div class="art-card-inner">
+            <img
+              src="https://res.cloudinary.com/hmx6diy4/image/upload/v1784653457/page-1_16_mubgtp.png"
+              alt="Chiaroscuro charcoal face portrait"
+              loading="lazy"
+              class="art-img"
+            />
+            <div class="art-overlay">
+              <div class="art-overlay-content">
+                <span class="art-cat">Portrait</span>
+                <h3 class="art-title">Chiaroscuro</h3>
+                <p class="art-desc">Bold shadows and strong highlights revealing a striking gaze.</p>
+                <div class="art-meta">
+                  <span>Charcoal + Graphite</span>
+                  <span>2023 · 20hrs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="art-card reveal-card" data-category="character" role="listitem">
+          <div class="art-card-inner">
+            <img
+              src="https://res.cloudinary.com/hmx6diy4/image/upload/v1784653456/page-1_4_pbm4fm.png"
+              alt="Hand sketching a portrait"
+              loading="lazy"
+              class="art-img"
+            />
+            <div class="art-overlay">
+              <div class="art-overlay-content">
+                <span class="art-cat">Character</span>
+                <h3 class="art-title">The Instrument</h3>
+                <p class="art-desc">Capture of the creative process, graphite on textured paper.</p>
+                <div class="art-meta">
+                  <span>Charcoal &amp; Blend</span>
+                  <span>2024 · 14hrs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="art-card reveal-card" data-category="portrait" role="listitem">
+          <div class="art-card-inner">
+            <img
+              src="https://res.cloudinary.com/hmx6diy4/image/upload/v1784653460/page-1_6_wzjhut.png"
+              alt="Quiet Reflection portrait sketch"
+              loading="lazy"
+              class="art-img"
+            />
+            <div class="art-overlay">
+              <div class="art-overlay-content">
+                <span class="art-cat">Portrait</span>
+                <h3 class="art-title">Quiet Reflection</h3>
+                <p class="art-desc">Soft shading capturing a serene expression in deep thought.</p>
+                <div class="art-meta">
+                  <span>Graphite 6B–2H</span>
+                  <span>2023 · 10hrs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="art-card reveal-card" data-category="character" role="listitem">
+          <div class="art-card-inner">
+            <img
+              src="https://res.cloudinary.com/hmx6diy4/image/upload/v1784653463/page-1_y83jhw.png"
+              alt="Inner Voice character drawing"
+              loading="lazy"
+              class="art-img"
+            />
+            <div class="art-overlay">
+              <div class="art-overlay-content">
+                <span class="art-cat">Character</span>
+                <h3 class="art-title">Inner Voice</h3>
+                <p class="art-desc">Deeply expressive ink-and-graphite character exploration.</p>
+                <div class="art-meta">
+                  <span>Ink + Pencil</span>
+                  <span>2023 · 6hrs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 7 -->
+        <article class="art-card reveal-card" data-category="character" role="listitem">
+          <div class="art-card-inner">
+            <img
+              src="https://res.cloudinary.com/hmx6diy4/image/upload/v1784653463/page-1_12_bq2ayp.png"
+              alt="Minimalist outline profile sketch"
+              loading="lazy"
+              class="art-img"
+            />
+            <div class="art-overlay">
+              <div class="art-overlay-content">
+                <span class="art-cat">Character</span>
+                <h3 class="art-title">Line &amp; Silhouette</h3>
+                <p class="art-desc">Minimalist profile sketching focusing on clean, fluid lines.</p>
+                <div class="art-meta">
+                  <span>Mechanical Pencil</span>
+                  <span>2024 · 8hrs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article class="art-card reveal-card" data-category="realistic" role="listitem">
+          <div class="art-card-inner">
+            <img
+              src="https://res.cloudinary.com/hmx6diy4/image/upload/v1784653456/page-1_1_lol38m.png"
+              alt="Open sketchbook charcoal drawings"
+              loading="lazy"
+              class="art-img"
+            />
+            <div class="art-overlay">
+              <div class="art-overlay-content">
+                <span class="art-cat">Realistic</span>
+                <h3 class="art-title">Charcoal Studies</h3>
+                <p class="art-desc">An array of quick charcoal drawings in the artist's sketchbook.</p>
+                <div class="art-meta">
+                  <span>Willow Charcoal</span>
+                  <span>2024 · 15hrs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 9 -->
+        <article class="art-card reveal-card" data-category="portrait" role="listitem">
+          <div class="art-card-inner">
+            <img
+              src="https://res.cloudinary.com/hmx6diy4/image/upload/v1784655490/7xzzc27xzzc27xzz_qdpaag.png"
+              alt="Detailed realistic portrait of old man"
+              loading="lazy"
+              class="art-img"
+            />
+            <div class="art-overlay">
+              <div class="art-overlay-content">
+                <span class="art-cat">Portrait</span>
+                <h3 class="art-title">The Elder's Wisdom</h3>
+                <p class="art-desc">Detailed textures capturing a lifetime of experience and wisdom.</p>
+                <div class="art-meta">
+                  <span>Graphite &amp; Charcoal</span>
+                  <span>2024 · 24hrs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 10 -->
+        <article class="art-card reveal-card" data-category="portrait" role="listitem">
+          <div class="art-card-inner">
+            <img
+              src="https://res.cloudinary.com/hmx6diy4/image/upload/v1784653460/page-1_10_fppawv.png"
+              alt="Contemporary portrait study"
+              loading="lazy"
+              class="art-img"
+            />
+            <div class="art-overlay">
+              <div class="art-overlay-content">
+                <span class="art-cat">Portrait</span>
+                <h3 class="art-title">Modern Muse</h3>
+                <p class="art-desc">Contemporary portrait studying balance and contrast in light.</p>
+                <div class="art-meta">
+                  <span>Graphite 2B-6B</span>
+                  <span>2024 · 16hrs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 11 -->
+        <article class="art-card reveal-card" data-category="realistic" role="listitem">
+          <div class="art-card-inner">
+            <img
+              src="https://res.cloudinary.com/hmx6diy4/image/upload/v1784653456/page-1_14_j2uexz.png"
+              alt="Artist drawing with graphite pencils"
+              loading="lazy"
+              class="art-img"
+            />
+            <div class="art-overlay">
+              <div class="art-overlay-content">
+                <span class="art-cat">Realistic</span>
+                <h3 class="art-title">Creative Flow</h3>
+                <p class="art-desc">Close-up capturing the exact moment graphite meets paper.</p>
+                <div class="art-meta">
+                  <span>Graphite 4B</span>
+                  <span>2023 · 9hrs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 12 -->
+        <article class="art-card reveal-card" data-category="character" role="listitem">
+          <div class="art-card-inner">
+            <img
+              src="https://res.cloudinary.com/hmx6diy4/image/upload/v1784653458/page-1_2_a8r9hw.png"
+              alt="Abstract line work sketch"
+              loading="lazy"
+              class="art-img"
+            />
+            <div class="art-overlay">
+              <div class="art-overlay-content">
+                <span class="art-cat">Character</span>
+                <h3 class="art-title">Symphony of Lines</h3>
+                <p class="art-desc">Experimental composition combining geometry with human contours.</p>
+                <div class="art-meta">
+                  <span>Pen &amp; Ink</span>
+                  <span>2024 · 7hrs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <!-- /masonry-gallery -->
+
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="skills-section section" id="skills" aria-labelledby="skills-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Expertise</span>
+        <h2 id="skills-heading" class="section-title">Artistic <em>Skills</em></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-item reveal">
+          <div class="skill-header">
+            <span class="skill-name">Portrait Sketching</span>
+            <span class="skill-pct">95%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+            <div class="skill-fill" data-width="95"></div>
+          </div>
+        </div>
+        <div class="skill-item reveal">
+          <div class="skill-header">
+            <span class="skill-name">Realistic Pencil Art</span>
+            <span class="skill-pct">92%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+            <div class="skill-fill" data-width="92"></div>
+          </div>
+        </div>
+        <div class="skill-item reveal">
+          <div class="skill-header">
+            <span class="skill-name">Hand Shading &amp; Blending</span>
+            <span class="skill-pct">90%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+            <div class="skill-fill" data-width="90"></div>
+          </div>
+        </div>
+        <div class="skill-item reveal">
+          <div class="skill-header">
+            <span class="skill-name">Character Drawing</span>
+            <span class="skill-pct">85%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+            <div class="skill-fill" data-width="85"></div>
+          </div>
+        </div>
+        <div class="skill-item reveal">
+          <div class="skill-header">
+            <span class="skill-name">Custom Artwork</span>
+            <span class="skill-pct">93%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="93" aria-valuemin="0" aria-valuemax="100">
+            <div class="skill-fill" data-width="93"></div>
+          </div>
+        </div>
+        <div class="skill-item reveal">
+          <div class="skill-header">
+            <span class="skill-name">Creative Composition</span>
+            <span class="skill-pct">88%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+            <div class="skill-fill" data-width="88"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ YOUTUBE ============ -->
+  <section class="youtube-section section" id="youtube" aria-labelledby="yt-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Watch the Process</span>
+        <h2 id="yt-heading" class="section-title">YouTube <em>Channel</em></h2>
+        <p class="section-sub">Watch the magic happen — from blank paper to breathtaking artwork</p>
+      </div>
+      <div class="yt-layout reveal">
+        <div class="yt-embed-wrap">
+          <div class="yt-embed-ratio">
+            <iframe
+              src="https://www.youtube.com/embed/kgxvh78h1M0?si=qG0-uueYyuoP8NOr"
+              title="Vishal Pencil Artist YouTube channel"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+        <div class="yt-info">
+          <div class="yt-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" fill="#FF0000"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#fff"/></svg>
+          </div>
+          <h3 class="yt-channel-name">Vishal Pencil Artist</h3>
+          <p class="yt-desc">Speed drawings, tutorials, and behind-the-scenes of every artwork — subscribe to follow the journey from pencil to masterpiece.</p>
+          <a
+            href="https://www.youtube.com/@vishalpencilartist"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-yt"
+            aria-label="Subscribe to Vishal Pencil Artist on YouTube"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" fill="#FF0000"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#fff"/></svg>
+            Subscribe on YouTube
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSTAGRAM ============ -->
+  <section class="instagram-section section" id="instagram" aria-labelledby="ig-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Follow the Journey</span>
+        <h2 id="ig-heading" class="section-title">Instagram <em>Showcase</em></h2>
+      </div>
+      <div class="ig-grid reveal">
+        <!-- Replace these with your actual Instagram image thumbnails -->
+        <a href="https://www.instagram.com/vishalkumar_art" target="_blank" rel="noopener noreferrer" class="ig-item" aria-label="View on Instagram">
+          <img src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?w=300&auto=format&fit=crop&q=70" alt="Instagram artwork 1" loading="lazy" />
+          <div class="ig-hover"><svg viewBox="0 0 24 24" width="28" fill="white" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </a>
+        <a href="https://www.instagram.com/vishalkumar_art" target="_blank" rel="noopener noreferrer" class="ig-item" aria-label="View on Instagram">
+          <img src="https://images.unsplash.com/photo-1582201942988-13e60e4556ee?w=300&auto=format&fit=crop&q=70" alt="Instagram artwork 2" loading="lazy" />
+          <div class="ig-hover"><svg viewBox="0 0 24 24" width="28" fill="white" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </a>
+        <a href="https://www.instagram.com/vishalkumar_art" target="_blank" rel="noopener noreferrer" class="ig-item" aria-label="View on Instagram">
+          <img src="https://images.unsplash.com/photo-1580136579312-94651dfd596d?w=300&auto=format&fit=crop&q=70" alt="Instagram artwork 3" loading="lazy" />
+          <div class="ig-hover"><svg viewBox="0 0 24 24" width="28" fill="white" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </a>
+        <a href="https://www.instagram.com/vishalkumar_art" target="_blank" rel="noopener noreferrer" class="ig-item" aria-label="View on Instagram">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=300&auto=format&fit=crop&q=70" alt="Instagram artwork 4" loading="lazy" />
+          <div class="ig-hover"><svg viewBox="0 0 24 24" width="28" fill="white" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </a>
+        <a href="https://www.instagram.com/vishalkumar_art" target="_blank" rel="noopener noreferrer" class="ig-item" aria-label="View on Instagram">
+          <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?w=300&auto=format&fit=crop&q=70" alt="Instagram artwork 5" loading="lazy" />
+          <div class="ig-hover"><svg viewBox="0 0 24 24" width="28" fill="white" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </a>
+        <a href="https://www.instagram.com/vishalkumar_art" target="_blank" rel="noopener noreferrer" class="ig-item" aria-label="View on Instagram">
+          <img src="https://images.unsplash.com/photo-1504703395950-b89145a5425b?w=300&auto=format&fit=crop&q=70" alt="Instagram artwork 6" loading="lazy" />
+          <div class="ig-hover"><svg viewBox="0 0 24 24" width="28" fill="white" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+        </a>
+      </div>
+      <div class="ig-cta reveal">
+        <a href="https://www.instagram.com/vishalkumar_art" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="Follow Vishal Kumar Art on Instagram">
+          Follow @vishalkumar_art
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMMISSIONS ============ -->
+  <section class="commissions-section section" id="commissions" aria-labelledby="comm-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Custom Orders</span>
+        <h2 id="comm-heading" class="section-title">Commission <em>Services</em></h2>
+        <p class="section-sub">Own a one-of-a-kind handmade artwork created just for you</p>
+      </div>
+      <div class="comm-grid">
+
+        <article class="comm-card reveal-card" aria-label="Personal Portrait commission">
+          <div class="comm-card-top">
+            <span class="comm-icon" aria-hidden="true">◉</span>
+            <h3 class="comm-title">Personal Portrait</h3>
+          </div>
+          <p class="comm-desc">A stunning solo portrait of yourself or a loved one, crafted with photorealistic detail in graphite pencil.</p>
+          <div class="comm-info">
+            <span class="comm-time">⏱ 5–7 Days</span>
+          </div>
+          <a href="#contact" class="btn btn-outline">Order Now</a>
+        </article>
+
+        <article class="comm-card reveal-card" aria-label="Family Portrait commission">
+          <div class="comm-card-top">
+            <span class="comm-icon" aria-hidden="true">◈</span>
+            <h3 class="comm-title">Family Portrait</h3>
+          </div>
+          <p class="comm-desc">Capture your family's bond in a timeless handmade sketch. Multiple faces, perfectly composed into one artwork.</p>
+          <div class="comm-info">
+            <span class="comm-time">⏱ 10–14 Days</span>
+          </div>
+          <a href="#contact" class="btn btn-outline">Order Now</a>
+        </article>
+
+        <article class="comm-card comm-card--featured reveal-card" aria-label="Couple Sketch commission">
+          <div class="comm-card-badge">Popular</div>
+          <div class="comm-card-top">
+            <span class="comm-icon" aria-hidden="true">♡</span>
+            <h3 class="comm-title">Couple Sketch</h3>
+          </div>
+          <p class="comm-desc">The most heartfelt gift — a handmade couple portrait perfect for anniversaries, weddings, and special occasions.</p>
+          <div class="comm-info">
+            <span class="comm-time">⏱ 7–10 Days</span>
+          </div>
+          <a href="#contact" class="btn btn-primary">Order Now</a>
+        </article>
+
+        <article class="comm-card reveal-card" aria-label="Pet Portrait commission">
+          <div class="comm-card-top">
+            <span class="comm-icon" aria-hidden="true">◎</span>
+            <h3 class="comm-title">Pet Portrait</h3>
+          </div>
+          <p class="comm-desc">Immortalize your furry friend in a detailed pencil portrait that captures their unique personality and charm.</p>
+          <div class="comm-info">
+            <span class="comm-time">⏱ 5–7 Days</span>
+          </div>
+          <a href="#contact" class="btn btn-outline">Order Now</a>
+        </article>
+
+        <article class="comm-card reveal-card" aria-label="Custom Artwork commission">
+          <div class="comm-card-top">
+            <span class="comm-icon" aria-hidden="true">✦</span>
+            <h3 class="comm-title">Custom Artwork</h3>
+          </div>
+          <p class="comm-desc">Have a unique concept? Celebrities, characters, scenes, logos — if you can imagine it, I can sketch it.</p>
+          <div class="comm-info">
+            <span class="comm-time">⏱ Varies</span>
+          </div>
+          <a href="#contact" class="btn btn-outline">Order Now</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials-section section" id="testimonials" aria-labelledby="test-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Client Words</span>
+        <h2 id="test-heading" class="section-title">What They <em>Say</em></h2>
+      </div>
+      <div class="testimonial-slider reveal" id="testimonialSlider" role="region" aria-label="Client testimonials" aria-live="polite">
+        <div class="testimonial-track" id="testimonialTrack">
+
+          <blockquote class="testimonial-card">
+            <div class="t-stars" aria-label="5 stars">★★★★★</div>
+            <p class="t-text">"I ordered a family portrait as a gift and was absolutely blown away. Every detail — the expressions, the shading — was perfect. It made my mother cry happy tears."</p>
+            <footer class="t-author">
+              <span class="t-name">Priya Sharma</span>
+              <span class="t-role">Family Portrait</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div class="t-stars" aria-label="5 stars">★★★★★</div>
+            <p class="t-text">"The couple sketch Vishal made for our anniversary is now the centerpiece of our home. His ability to capture emotion in graphite is truly a rare talent."</p>
+            <footer class="t-author">
+              <span class="t-name">Rohit &amp; Neha Verma</span>
+              <span class="t-role">Couple Sketch</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div class="t-stars" aria-label="5 stars">★★★★★</div>
+            <p class="t-text">"Ordered a pet portrait of my dog Bruno. The level of detail is unreal — you can see every hair! Delivered on time and carefully packed. Highly recommend!"</p>
+            <footer class="t-author">
+              <span class="t-name">Aditya Nair</span>
+              <span class="t-role">Pet Portrait</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div class="t-stars" aria-label="5 stars">★★★★★</div>
+            <p class="t-text">"Vishal captured my late father's likeness from an old photograph with such accuracy and sensitivity. It was an emotional experience seeing it complete. Thank you."</p>
+            <footer class="t-author">
+              <span class="t-name">Meera Joshi</span>
+              <span class="t-role">Personal Portrait</span>
+            </footer>
+          </blockquote>
+
+        </div>
+        <div class="slider-controls" role="group" aria-label="Testimonial navigation">
+          <button class="slider-prev" id="sliderPrev" aria-label="Previous testimonial">&#8592;</button>
+          <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Testimonial indicators"></div>
+          <button class="slider-next" id="sliderNext" aria-label="Next testimonial">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact-section section" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Get in Touch</span>
+        <h2 id="contact-heading" class="section-title">Let's Create <em>Together</em></h2>
+        <p class="section-sub">Commission a custom artwork or just say hello</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3 class="contact-info-title">Contact Details</h3>
+          <div class="contact-links">
+            <a href="mailto:vishalkumarrai942@gmail.com" class="contact-link" aria-label="Send email to Vishal">
+              <span class="clink-icon" aria-hidden="true">✉</span>
+              <span class="clink-text">
+                <span class="clink-label">Email</span>
+                <span class="clink-val">vishalkumarrai942@gmail.com</span>
+              </span>
+            </a>
+            <a href="https://www.instagram.com/vishalkumar_art" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="Follow on Instagram">
+              <span class="clink-icon" aria-hidden="true">◈</span>
+              <span class="clink-text">
+                <span class="clink-label">Instagram</span>
+                <span class="clink-val">@vishalkumar_art</span>
+              </span>
+            </a>
+            <a href="https://www.youtube.com/@vishalpencilartist" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="Watch on YouTube">
+              <span class="clink-icon" aria-hidden="true">▷</span>
+              <span class="clink-text">
+                <span class="clink-label">YouTube</span>
+                <span class="clink-val">@vishalpencilartist</span>
+              </span>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form reveal-right" id="contactForm" novalidate aria-label="Contact form">
+          <div class="form-group">
+            <label for="name" class="form-label">Your Name</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Priya Sharma" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com" required autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="service" class="form-label">Service Required</label>
+            <select id="service" name="service" class="form-input">
+              <option value="">Select a service…</option>
+              <option value="personal">Personal Portrait</option>
+              <option value="family">Family Portrait</option>
+              <option value="couple">Couple Sketch</option>
+              <option value="pet">Pet Portrait</option>
+              <option value="custom">Custom Artwork</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your commission idea…" required rows="5"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-success" id="formSuccess" role="alert" aria-live="assertive">✓ Message sent! I'll get back to you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">VKR</span>
+          <p class="footer-tagline">Transforming Pencil Into Emotion</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#youtube">Videos</a></li>
+            <li><a href="#commissions">Commissions</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/vishalkumar_art" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@vishalpencilartist" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="20" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#111"/></svg>
+          </a>
+          <a href="mailto:vishalkumarrai942@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="20" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footerYear"></span> Vishal Kumar Rajbhar. All rights reserved.</p>
+        <p class="footer-credit">Handcrafted with ✦ and graphite</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
